@@ -14,3 +14,12 @@ Go to `File` > `Load Add-On File...`
 
 # How to use
 
+## 1. Select WebSocket message
+
+![ZAP Select WS message](https://raw.githubusercontent.com/wiki/GoSecure/zap-autodecode-view/images/zap3.png)
+
+## 2. Change view
+
+By default, the Text and Hex are available. The plugin is adding "Auto-decode".
+
+![ZAP Change view](https://raw.githubusercontent.com/wiki/GoSecure/zap-autodecode-view/images/zap4.png)
