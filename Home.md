@@ -1,5 +1,7 @@
 # How to install
 
+The latest known working version of ZAP with this plugin is 2.10.0 which you can [grab from here](https://github.com/zaproxy/zaproxy/releases/v2.10.0/).
+
 ## 1. Menu
 
 Go to `File` > `Load Add-On File...`
